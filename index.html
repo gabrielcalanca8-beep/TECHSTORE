@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHSTORE | Tecnologia para você</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TECHSTORE</h1>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <button id="btn-carrinho" type="button">
+            🛒 Carrinho (<span id="contador-carrinho">0</span>)
+        </button>
+    </header>
+
+    <main>
+        <section id="inicio" class="banner">
+            <h2>O futuro da tecnologia está aqui.</h2>
+            <p>Encontre os melhores produtos tecnológicos com entrega rápida.</p>
+            <a href="#produtos" class="btn-principal">Ver Ofertas</a>
+        </section>
+
+        <section id="produtos" class="vitrine">
+            <h2>Destaques da Loja</h2>
+            <div class="grid-produtos">
+                <div class="card-produto">
+                    <img src="https://placehold.co" alt="Fone Bluetooth Pro">
+                    <h3>Fone Bluetooth Pro</h3>
+                    <p class="preco">R$ 149,90</p>
+                    <button type="button" class="btn-adicionar" data-nome="Fone Bluetooth Pro" data-preco="149.90">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+
+                <div class="card-produto">
+                    <img src="https://placehold.co" alt="Smartwatch Ultra">
+                    <h3>Smartwatch Ultra</h3>
+                    <p class="preco">R$ 299,90</p>
+                    <button type="button" class="btn-adicionar" data-nome="Smartwatch Ultra" data-preco="299.90">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+
+                <div class="card-produto">
+                    <img src="https://placehold.co" alt="Teclado Mecânico RGB">
+                    <h3>Teclado Mecânico RGB</h3>
+                    <p class="preco">R$ 219,90</p>
+                    <button type="button" class="btn-adicionar" data-nome="Teclado Mecânico RGB" data-preco="219.90">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <h2>Por que comprar na TECHSTORE?</h2>
+            <p>Garantia de qualidade, envio imediato e suporte especializado para você equipar seu setup.</p>
+        </section>
+    </main>
+
+    <!-- Aba Lateral do Carrinho -->
+    <aside id="modal-carrinho" class="carrinho-oculto">
+        <div class="carrinho-conteudo">
+            <div class="carrinho-topo">
+                <h3>Seu Carrinho</h3>
+                <button type="button" id="btn-fechar-carrinho">✖</button>
+            </div>
+            <ul id="itens-carrinho"></ul>
+            <div class="carrinho-rodape">
+                <p>Total: <strong id="total-carrinho">R$ 0,00</strong></p>
+                <button type="button" class="btn-finalizar" id="btn-whatsapp">Finalizar no WhatsApp</button>
+            </div>
+        </div>
+    </aside>
+
+    <footer id="contato">
+        <p>© 2026 TECHSTORE - Todos os direitos reservados.</p>
+    </footer>
+
+    
+    <script src="js/script.js"></script>
+
+</body>
+</html>

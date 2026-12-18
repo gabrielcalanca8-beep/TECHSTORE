@@ -64,12 +64,17 @@ nav a:hover {
     background-color: #8b5cf6;
 }
 
-/* Banner Principal */
+/* Banner Principal com Imagem */
 .banner {
     text-align: center;
-    padding: 100px 8%;
-    background: radial-gradient(circle at top, #1d1636 0%, #0b0b12 70%);
+    padding: 120px 8%;
+    /* A primeira linha cria uma película escura para dar leitura no texto branco */
+    background-image: linear-gradient(rgba(11, 11, 18, 0.75), rgba(11, 11, 18, 0.90)), url('https://static.vecteezy.com/ti/vetor-gratis/p2/2735710-dark-purple-vector-background-with-triangulos-vetor.jpg');
+    background-size: cover;       /* Faz a imagem preencher todo o espaço sem esticar */
+    background-position: center;  /* Centraliza o foco da foto */
+    background-repeat: no-repeat;
 }
+
 
 .banner h2 {
     font-size: 42px;
